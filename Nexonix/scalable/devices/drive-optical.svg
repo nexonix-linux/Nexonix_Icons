@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="0" y1="180" x2="0" y2="844"><stop offset="0" stop-color="#B4F5D2"/><stop offset="1" stop-color="#5ED99E"/></linearGradient>
+<mask id="m"><rect width="1024" height="1024" fill="#fff"/><circle cx="512" cy="512" r="46" fill="#000"/></mask>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="640"><stop offset="0" stop-color="#2FA474"/><stop offset="1" stop-color="#0E5742"/></linearGradient>
+<filter id="s" x="-25%" y="-35%" width="150%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000" flood-opacity=".4"/></filter>
+</defs>
+<g filter="url(#s)"><circle cx="512" cy="512" r="340" fill="url(#f)" mask="url(#m)"/></g><circle cx="512" cy="512" r="150" fill="url(#b)" mask="url(#m)"/><path d="M270 400A260 260 0 0 1 400 272" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="22" stroke-linecap="round"/>
+</svg>

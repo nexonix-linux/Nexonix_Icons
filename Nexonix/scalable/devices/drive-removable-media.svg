@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="700"><stop offset="0" stop-color="#2FA474"/><stop offset="1" stop-color="#0E5742"/></linearGradient>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="0" y1="450" x2="0" y2="700"><stop offset="0" stop-color="#B4F5D2"/><stop offset="1" stop-color="#5ED99E"/></linearGradient>
+<linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="440" x2="0" y2="600"><stop offset="0" stop-color="#F6F8F8"/><stop offset="1" stop-color="#C4CACD"/></linearGradient>
+<filter id="s" x="-25%" y="-35%" width="150%" height="180%"><feDropShadow dx="0" dy="-6" stdDeviation="22" flood-color="#000" flood-opacity=".45"/></filter>
+</defs>
+<rect x="110" y="440" width="180" height="160" rx="26" fill="url(#l)" /><rect x="160" y="480" width="40" height="36" rx="8" fill="#7C868C" /><rect x="220" y="480" width="40" height="36" rx="8" fill="#7C868C" /><rect x="250" y="380" width="570" height="320" rx="90" fill="url(#b)" /><path d="M250.0 645.0Q250 590 304.3 576.5L765.7 461.4Q820 447.883038379387 820.0 503.9L820.0 644.0Q820 700 764.0 700.0L306.0 700.0Q250 700 250.0 645.0Z" fill="url(#f)" filter="url(#s)"/><circle cx="728" cy="440" r="26" fill="#0E0F10" opacity=".55"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="m" gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="804"><stop offset="0" stop-color="#B4F5D2"/><stop offset="1" stop-color="#5ED99E"/></linearGradient>
+<linearGradient id="d" gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="804"><stop offset="0" stop-color="#2FA474"/><stop offset="1" stop-color="#15704F"/></linearGradient>
+<linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="804"><stop offset="0" stop-color="#F6F8F8"/><stop offset="1" stop-color="#C4CACD"/></linearGradient>
+<filter id="s" x="-25%" y="-35%" width="150%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000" flood-opacity=".55"/></filter>
+
+</defs>
+<rect x="0" y="0" width="1024" height="1024" rx="228" fill="#0E0F10" /><rect x="190" y="330" width="644" height="390" rx="80" fill="url(#d)" /><path d="M190.0 650.0Q190 600 238.5 587.9L785.5 451.5Q834 439.43276616899163 834.0 489.4L834.0 670.0Q834 720 784.0 720.0L240.0 720.0Q190 720 190.0 670.0Z" fill="url(#m)" filter="url(#s)"/><circle cx="272" cy="668" r="20" fill="#0E5742"/><path d="M340 668L440 668" fill="none" stroke="#0E5742" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+</svg>

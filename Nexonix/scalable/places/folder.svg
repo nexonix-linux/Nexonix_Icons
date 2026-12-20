@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" y1="196" x2="0" y2="810"><stop offset="0" stop-color="#2FA474"/><stop offset="1" stop-color="#0E5742"/></linearGradient>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="0" y1="368.5160938164372" x2="0" y2="810"><stop offset="0" stop-color="#B4F5D2"/><stop offset="1" stop-color="#5ED99E"/></linearGradient>
+<filter id="s" x="-25%" y="-35%" width="150%" height="180%"><feDropShadow dx="0" dy="-6" stdDeviation="22" flood-color="#000" flood-opacity=".45"/></filter>
+<clipPath id="c"><path d="M128.0 624.0Q128 560 190.1 544.5L833.9 384.0Q896 368.5160938164372 896.0 432.5L896.0 746.0Q896 810 832.0 810.0L192.0 810.0Q128 810 128.0 746.0Z"/></clipPath>
+</defs>
+<path d="M208 196H400C430 196 452 208 468 232L484 256C496 274 512 284 540 284H816A80 80 0 0 1 896 364V730A80 80 0 0 1 816 810H208A80 80 0 0 1 128 730V276A80 80 0 0 1 208 196Z" fill="url(#b)"/>
+<path d="M128.0 624.0Q128 560 190.1 544.5L833.9 384.0Q896 368.5160938164372 896.0 432.5L896.0 746.0Q896 810 832.0 810.0L192.0 810.0Q128 810 128.0 746.0Z" fill="url(#f)" filter="url(#s)"/>
+<path d="M176 559L850 391" stroke="#fff" stroke-opacity=".6" stroke-width="8" stroke-linecap="round" clip-path="url(#c)"/>
+</svg>

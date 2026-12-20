@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="840"><stop offset="0" stop-color="#2FA474"/><stop offset="1" stop-color="#0E5742"/></linearGradient>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="0" y1="480" x2="0" y2="840"><stop offset="0" stop-color="#B4F5D2"/><stop offset="1" stop-color="#5ED99E"/></linearGradient>
+<linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="240" x2="0" y2="440"><stop offset="0" stop-color="#F6F8F8"/><stop offset="1" stop-color="#C4CACD"/></linearGradient>
+<filter id="s" x="-25%" y="-35%" width="150%" height="180%"><feDropShadow dx="0" dy="-6" stdDeviation="22" flood-color="#000" flood-opacity=".45"/></filter>
+<filter id="p" x="-25%" y="-35%" width="150%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#000" flood-opacity=".35"/></filter>
+<clipPath id="c"><path d="M294.4 435.8Q290 380 346.0 380.0L678.0 380.0Q734 380 729.6 435.8L702.4 784.2Q698 840 642.0 840.0L382.0 840.0Q326 840 321.6 784.2Z"/></clipPath>
+</defs>
+<path d="M294.4 435.8Q290 380 346.0 380.0L678.0 380.0Q734 380 729.6 435.8L702.4 784.2Q698 840 642.0 840.0L382.0 840.0Q326 840 321.6 784.2Z" fill="url(#b)"/><g clip-path="url(#c)"><path d="M240.0 561.0Q240 560 241.0 559.8L799.0 420.6Q800 420.3763184078188 800.0 421.4L800.0 899.0Q800 900 799.0 900.0L241.0 900.0Q240 900 240.0 899.0Z" fill="url(#f)" filter="url(#s)"/></g><path d="M440 560L456 780" fill="none" stroke="#0E5742" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><path d="M584 560L568 780" fill="none" stroke="#0E5742" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><g filter="url(#p)"><path d="M336.3 376.9Q330 360 347.6 356.2L592.4 303.8Q610 300 615.2 317.2L634.8 382.8Q640 400 622.2 402.5L377.8 437.5Q360 440 353.7 423.1Z" fill="url(#l)"/></g><path d="M427.3 346.4Q420 330 437.1 324.5L682.9 245.5Q700 240 706.2 256.9L733.8 333.1Q740 350 722.5 354.4L477.5 415.6Q460 420 452.7 403.6Z" fill="url(#l)"/><g transform="rotate(-14 512 320)" filter="url(#s)"><rect x="236" y="270" width="552" height="92" rx="46" fill="url(#f)"/><rect x="420" y="214" width="184" height="64" rx="32" fill="url(#f)"/></g>
+</svg>

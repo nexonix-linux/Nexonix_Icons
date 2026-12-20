@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="m" gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="804"><stop offset="0" stop-color="#B4F5D2"/><stop offset="1" stop-color="#5ED99E"/></linearGradient>
+<linearGradient id="d" gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="804"><stop offset="0" stop-color="#2FA474"/><stop offset="1" stop-color="#15704F"/></linearGradient>
+<linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="804"><stop offset="0" stop-color="#F6F8F8"/><stop offset="1" stop-color="#C4CACD"/></linearGradient>
+<filter id="s" x="-25%" y="-35%" width="150%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000" flood-opacity=".55"/></filter>
+
+</defs>
+<rect x="0" y="0" width="1024" height="1024" rx="228" fill="#0E0F10" /><rect x="252" y="250" width="520" height="560" rx="80" fill="url(#l)" /><path d="M253.0 330.0Q252 330 252.0 329.0L252.0 251.0Q252 250 253.0 250.0L771.0 250.0Q772 250 772.0 251.0L772.0 329.0Q772 330 771.0 330.0Z" fill="none"/><clipPath id="cc"><rect x="252" y="250" width="520" height="560" rx="80"/></clipPath><g clip-path="url(#cc)"><rect x="252" y="250" width="520" height="150" fill="url(#d)"/></g><rect x="346" y="206" width="64" height="110" rx="32" fill="url(#m)" filter="url(#s)"/><rect x="614" y="206" width="64" height="110" rx="32" fill="url(#m)" filter="url(#s)"/><circle cx="380" cy="520" r="28" fill="url(#d)"/><circle cx="380" cy="660" r="28" fill="url(#d)"/><circle cx="512" cy="520" r="28" fill="url(#d)"/><circle cx="512" cy="660" r="28" fill="url(#d)"/><rect x="594" y="612" width="100" height="100" rx="26" fill="url(#m)" filter="url(#s)"/>
+</svg>
