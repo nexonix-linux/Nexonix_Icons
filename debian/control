@@ -1,0 +1,14 @@
+Source: nexonix-icons
+Section: gnome
+Priority: optional
+Maintainer: Nexonix Linux <packages@nexonix.invalid>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: nexonix-icons
+Architecture: all
+Depends: ${misc:Depends}, adwaita-icon-theme
+Description: Nexonix Linux icon theme
+ Application, folder, file type and drive icons in the Nexonix style. Every
+ icon the theme does not draw comes from Adwaita.
